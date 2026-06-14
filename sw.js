@@ -1,5 +1,5 @@
-const CACHE = 'baht-cmd-v7';
-const ASSETS = ['/', '/index.html', '/manifest.json', '/icon-96.png', '/icon-180.png', '/icon-192.png', '/icon-512.png'];
+const CACHE = 'baht-cmd-v8';
+const ASSETS = ['/', '/index.html', '/manifest.json', '/icon-96.png', '/icon-180.png', '/icon-192.png', '/icon-512.png', '/splash-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(
